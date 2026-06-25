@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this software or method, please cite the paper below."
+title: "PPOPCORN: Reinforcement Learning-Driven Model Compression — Structured Layer-Wise Parameter Pruning"
+authors:
+  - family-names: Gupta
+    given-names: Ashmit
+    affiliation: "Indian Institute of Technology Ropar"
+  - family-names: Dhamija
+    given-names: Anany
+    affiliation: "Indian Institute of Technology Ropar"
+  - family-names: Gupta
+    given-names: Manik
+    affiliation: "Indian Institute of Technology Ropar"
+  - family-names: Kukrety
+    given-names: Parul
+    affiliation: "Indian Institute of Technology Ropar"
+  - family-names: Jha
+    given-names: Shashi Shekhar
+    affiliation: "Indian Institute of Technology Ropar"
+  - family-names: Mishra
+    given-names: Sudeepta
+    affiliation: "Indian Institute of Technology Ropar"
+preferred-citation:
+  type: conference-paper
+  title: "Reinforcement Learning-Driven Model Compression: Structured Layer-Wise Parameter Pruning"
+  authors:
+    - family-names: Gupta
+      given-names: Ashmit
+    - family-names: Dhamija
+      given-names: Anany
+    - family-names: Gupta
+      given-names: Manik
+    - family-names: Kukrety
+      given-names: Parul
+    - family-names: Jha
+      given-names: Shashi Shekhar
+    - family-names: Mishra
+      given-names: Sudeepta
+  collection-title: "Frontiers in Artificial Intelligence and Applications (FAIA)"
+  year: 2025

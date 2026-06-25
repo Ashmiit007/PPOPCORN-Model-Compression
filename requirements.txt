@@ -1,0 +1,12 @@
+torch>=2.0
+torchvision>=0.15
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+pyyaml
+tqdm
+# Optional — used only by the exploratory/visualisation cells in the notebook:
+umap-learn
+loralib

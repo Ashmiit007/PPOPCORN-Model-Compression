@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ppopcorn"
+version = "0.1.0"
+description = "Reinforcement Learning-Driven Model Compression: Structured Layer-Wise Parameter Pruning (PPO)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Ashmit Gupta" },
+    { name = "Anany Dhamija" },
+    { name = "Manik Gupta" },
+    { name = "Parul Kukrety" },
+    { name = "Shashi Shekhar Jha" },
+    { name = "Sudeepta Mishra" },
+]
+keywords = ["model-compression", "pruning", "reinforcement-learning", "ppo", "deep-learning", "pytorch"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.0",
+    "torchvision>=0.15",
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "scipy",
+    "matplotlib",
+    "pyyaml",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+viz = ["umap-learn", "loralib"]
+
+[project.urls]
+Repository = "https://github.com/Ashmiit007/PPOPCORN-Model-Compression"
+
+[tool.setuptools.packages.find]
+where = ["src"]
